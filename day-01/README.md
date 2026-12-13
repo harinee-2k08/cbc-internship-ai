@@ -2,9 +2,15 @@
 
 What I built: ...
 
+"I created my first python program using Google Colab."
+
 What it printed: ...
 
+"My name (Harinee), today's date where its my Day-1 of my internship, my internship goal and python version."
+
 What I learned: ...
+
+"I learned a basic code in python program."
 
 ![output](output_day1.png)
 
