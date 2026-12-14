@@ -1,10 +1,16 @@
 # Day 2: Data with pandas
 
-What I built: ...
+What I built: ...  
 
-What it printed: ...
+"I created a Python program to analyse student data."
 
-What I learned: ...
+What it printed: ...  
+
+"It displayed the number of students, missing values, average scores and branch details."
+
+What I learned: ...  
+
+"I learned how to use Pandas to read and analyse data."
 
 ![output](output_day2.png)
 
