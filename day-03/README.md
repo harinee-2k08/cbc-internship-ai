@@ -2,9 +2,15 @@
 
 What I built: ...
 
-What it printed: ...
+"I built my first Machine Learning model using a Decision Tree Classifier."
 
-What I learned: ...
+What it printed: ...  
+
+"It printed the model accuracy and predicted the flower as Setosa."
+
+What I learned: ...  
+
+"I learned how to train and test a machine learning model and understand its accuracy."
 
 ![output](output_day3.png)
 
