@@ -2,9 +2,15 @@
 
 What I built: ...
 
+"I built a Decision Tree model using the Iris dataset to predict flower classes and evaluate its performance."
+
 What it printed: ...
 
+"It printed the confusion matrix, classification report, training accuracy and testing accuracy."
+
 What I learned: ...
+
+"I learned how to evaluate a machine learning model using a confusion matrix and accuracy score. I also understood what overfitting is and why a model trained on very few data samples may perform poorly."
 
 ![output](output_day4.png)
 
